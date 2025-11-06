@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <defs>
+    <radialGradient id="heartGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#ff9a9e;stop-opacity:0.1"/>
+      <stop offset="100%" style="stop-color:#fecfef;stop-opacity:0"/>
+    </radialGradient>
+  </defs>
+  <path d="M500,850 C300,650 100,450 100,250 C100,150 175,75 275,75 C350,75 425,125 500,200 C575,125 650,75 725,75 C825,75 900,150 900,250 C900,450 700,650 500,850z" fill="url(#heartGrad)"/>
+</svg>

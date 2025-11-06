@@ -1,0 +1,450 @@
+[
+  {
+    "id": "tangled",
+    "name": "Tangled",
+    "type": "background-image",
+    "css_class": "tangled",
+    "preview": "/images/tangled.jpg",
+    "notes": "Rapunzel's floating lanterns scene"
+  },
+  {
+    "id": "frog-village",
+    "name": "Frog Village",
+    "type": "background-image",
+    "css_class": "frog-village",
+    "preview": "/images/frog-village.jpg",
+    "notes": "Peaceful Japanese village with frog and water lilies"
+  },
+  {
+    "id": "jellyfish",
+    "name": "Jellyfish",
+    "type": "background-image",
+    "css_class": "jellyfish",
+    "preview": "/images/jellyfish.jpg",
+    "notes": "Beautiful pink and blue jellyfish underwater"
+  },
+  {
+    "id": "starry-night-tree",
+    "name": "Starry Night Tree",
+    "type": "background-image",
+    "css_class": "starry-night-tree",
+    "preview": "/images/starry-night-tree.jpg",
+    "notes": "Tree silhouette under purple starry sky"
+  },
+  {
+    "id": "purple-flowers",
+    "name": "Purple Flowers",
+    "type": "background-image",
+    "css_class": "purple-flowers",
+    "preview": "/images/purple-flowers.jpg",
+    "notes": "Soft white and purple cherry blossoms"
+  },
+  {
+    "id": "full-moon",
+    "name": "Full Moon",
+    "type": "background-image",
+    "css_class": "full-moon",
+    "preview": "/images/full-moon.jpg",
+    "notes": "Majestic full moon in dark sky"
+  },
+  {
+    "id": "lightning-storm",
+    "name": "Lightning Storm",
+    "type": "background-image",
+    "css_class": "lightning-storm",
+    "preview": "/images/lightning-storm.jpg",
+    "notes": "Powerful lightning strike in purple storm"
+  },
+  {
+    "id": "cute-dolls",
+    "name": "Cute Dolls",
+    "type": "background-image",
+    "css_class": "cute-dolls",
+    "preview": "/images/cute-dolls.jpg",
+    "notes": "Sweet miniature dolls on bench"
+  },
+  {
+    "id": "toothless",
+    "name": "Toothless",
+    "type": "background-image",
+    "css_class": "toothless",
+    "preview": "/images/toothless.jpg",
+    "notes": "Toothless dragon close-up with green eyes"
+  },
+  {
+    "id": "spider-man",
+    "name": "Spider Man",
+    "type": "background-image",
+    "css_class": "spider-man",
+    "preview": "/images/spider-man.jpg",
+    "notes": "Spider-Man in the rain with golden effects"
+  },
+  {
+    "id": "spiderman-city",
+    "name": "Spiderman City",
+    "type": "background-image",
+    "css_class": "spiderman-city",
+    "preview": "/images/spiderman-city.jpg",
+    "notes": "Spider-Man overlooking the city at night"
+  },
+  {
+    "id": "zootopia",
+    "name": "Zootopia",
+    "type": "background-image",
+    "css_class": "zootopia",
+    "preview": "/images/zootopia.jpg",
+    "notes": "Judy and Nick in sunny forest"
+  },
+  {
+    "id": "minions",
+    "name": "Minions",
+    "type": "background-image",
+    "css_class": "minions",
+    "preview": "/images/minions.jpg",
+    "notes": "Cheerful minions stacked together"
+  },
+  {
+    "id": "zootopia-orange",
+    "name": "Zootopia Orange",
+    "type": "background-image",
+    "css_class": "zootopia-orange",
+    "preview": "/images/zootopia-2.jpg",
+    "notes": "Nick and Judy on orange background"
+  },
+  {
+    "id": "southwest-landscape",
+    "name": "Southwest Landscape",
+    "type": "background-image",
+    "css_class": "southwest-landscape",
+    "preview": "/images/southwest-landscape.jpg",
+    "notes": "Desert sunset with cabin and cacti"
+  },
+  {
+    "id": "pink-flowers-garden",
+    "name": "Pink Flowers Garden",
+    "type": "background-image",
+    "css_class": "pink-flowers-garden",
+    "preview": "/images/pink-flowers-2.jpg",
+    "notes": "Beautiful pink flower garden with butterfly"
+  },
+  {
+    "id": "butterflies-magic",
+    "name": "Butterflies Magic",
+    "type": "background-image",
+    "css_class": "butterflies-magic",
+    "preview": "/images/butterflies.jpg",
+    "notes": "Magical blue butterflies with mushrooms"
+  },
+  {
+    "id": "dark-forest-lantern",
+    "name": "Dark Forest Lantern",
+    "type": "background-image",
+    "css_class": "dark-forest-lantern",
+    "preview": "/images/dark-forest.jpg",
+    "notes": "Mysterious forest with glowing lantern"
+  },
+  {
+    "id": "hello-kitty",
+    "name": "Hello Kitty",
+    "type": "background-image",
+    "css_class": "hello-kitty",
+    "preview": "/images/hello-kitty.jpg",
+    "notes": "Hello Kitty at sunset beach"
+  },
+  {
+    "id": "koi-garden",
+    "name": "Koi Garden",
+    "type": "background-image",
+    "css_class": "koi-garden",
+    "preview": "/images/koi-garden.jpg",
+    "notes": "Elegant koi fish in underwater garden"
+  },
+  {
+    "id": "white-lilies",
+    "name": "White Lilies",
+    "type": "background-image",
+    "css_class": "white-lilies",
+    "preview": "/images/white-lilies.jpg",
+    "notes": "Serene white lily field at sunrise"
+  },
+  {
+    "id": "cat-in-leaves",
+    "name": "Cat In Leaves",
+    "type": "background-image",
+    "css_class": "cat-in-leaves",
+    "preview": "/images/cat-in-leaves.jpg",
+    "notes": "Cute cat hiding in green leaves"
+  },
+  {
+    "id": "starry-night-city",
+    "name": "Starry Night City",
+    "type": "background-image",
+    "css_class": "starry-night-city",
+    "preview": "/images/starry-night-city.jpg",
+    "notes": "Van Gogh inspired starry sky over city"
+  },
+  {
+    "id": "powerpuff-girls",
+    "name": "Powerpuff Girls",
+    "type": "background-image",
+    "css_class": "powerpuff-girls",
+    "preview": "/images/powerpuff-girls.jpg",
+    "notes": "Blossom, Bubbles, and Buttercup"
+  },
+  {
+    "id": "gumball-darwin",
+    "name": "Gumball And Darwin",
+    "type": "background-image",
+    "css_class": "gumball-darwin",
+    "preview": "/images/gumball-darwin.jpg",
+    "notes": "Gumball and Darwin in school library"
+  },
+  {
+    "id": "peaceful-pond",
+    "name": "Peaceful Pond",
+    "type": "background-image",
+    "css_class": "peaceful-pond",
+    "preview": "/images/peaceful-pond.jpg",
+    "notes": "White ducks in tranquil pond with lilies"
+  },
+  {
+    "id": "purple-beach",
+    "name": "Purple Beach",
+    "type": "background-image",
+    "css_class": "purple-beach",
+    "preview": "/images/purple-beach.jpg",
+    "notes": "Tropical beach at purple sunset"
+  },
+  {
+    "id": "star-wars",
+    "name": "Star Wars",
+    "type": "background-image",
+    "css_class": "star-wars",
+    "preview": "/images/star-wars.jpg",
+    "notes": "Star Wars galaxy map with planets"
+  },
+  {
+    "id": "pixar-car",
+    "name": "Pixar Car",
+    "type": "background-image",
+    "css_class": "pixar-car",
+    "preview": "/images/pixar-car.jpg",
+    "notes": "Lightning McQueen style racing car with neon glow"
+  },
+  {
+    "id": "pink-flowers",
+    "name": "Pink Flowers",
+    "type": "background-image",
+    "css_class": "pink-flowers",
+    "preview": "/images/pink-flowers.jpg",
+    "notes": "Soft watercolor cherry blossom petals"
+  },
+  {
+    "id": "blue-aura",
+    "name": "Blue Aura",
+    "type": "background-image",
+    "css_class": "blue-aura",
+    "preview": "/images/blue-aura.jpg",
+    "notes": "Deep blue gradient aura effect"
+  },
+  {
+    "id": "pink-aura",
+    "name": "Pink Aura",
+    "type": "background-image",
+    "css_class": "pink-aura",
+    "preview": "/images/pink-aura.jpg",
+    "notes": "Soft pink gradient aura glow"
+  },
+  {
+    "id": "purple-aura",
+    "name": "Purple Aura",
+    "type": "background-image",
+    "css_class": "purple-aura",
+    "preview": "/images/purple-aura.jpg",
+    "notes": "Lavender purple gradient aura"
+  },
+  {
+    "id": "brooklyn-bridge",
+    "name": "Brooklyn Bridge",
+    "type": "background-image",
+    "css_class": "brooklyn-bridge",
+    "preview": "/images/brooklyn-bridge.jpg",
+    "notes": "NYC Brooklyn Bridge at night with city lights"
+  },
+  {
+    "id": "mountain-lake",
+    "name": "Mountain Lake",
+    "type": "background-image",
+    "css_class": "mountain-lake",
+    "preview": "/images/mountain-lake.jpg",
+    "notes": "Peaceful alpine lake surrounded by mountains"
+  },
+  {
+    "id": "sunset-mountains",
+    "name": "Sunset Mountains",
+    "type": "background-image",
+    "css_class": "sunset-mountains",
+    "preview": "/images/sunset-mountains.jpg",
+    "notes": "Golden hour mountain layers with pink and orange sky"
+  },
+  {
+    "id": "blue-flower",
+    "name": "Blue Flower",
+    "type": "background-image",
+    "css_class": "blue-flower",
+    "preview": "/images/blue-flower.jpg",
+    "notes": "Stunning blue flower on black background"
+  },
+  {
+    "id": "aurora-borealis",
+    "name": "Aurora Borealis",
+    "type": "background-image",
+    "css_class": "aurora-borealis",
+    "preview": "/images/aurora-borealis.jpg",
+    "notes": "Northern lights over mountain landscape"
+  },
+  {
+    "id": "plain-pink",
+    "name": "Plain Pink",
+    "type": "animated-gradient",
+    "css_class": "plain-pink",
+    "gradient_preview": "linear-gradient(45deg, hsl(330, 100%, 71%), hsl(350, 100%, 78%))",
+    "notes": "Soft pink/purple gradient with glowing heart shape overlay"
+  },
+  {
+    "id": "dark-purple-heart",
+    "name": "Dark Purple Heart",
+    "type": "animated-gradient",
+    "css_class": "dark-purple-heart",
+    "gradient_preview": "linear-gradient(135deg, hsl(270, 50%, 25%) 0%, hsl(300, 40%, 10%) 50%, hsl(270, 60%, 20%) 100%)",
+    "notes": "Deep purple to black gradient with pulsing heart silhouette"
+  },
+  {
+    "id": "light-pink",
+    "name": "Light Pink",
+    "type": "animated-gradient",
+    "css_class": "light-pink",
+    "gradient_preview": "linear-gradient(135deg, hsl(350, 100%, 85%) 0%, hsl(330, 100%, 90%) 50%, hsl(10, 100%, 80%) 100%)",
+    "notes": "Light pink gradient with glowing heart and flare effects"
+  },
+  {
+    "id": "twilight-peach-aura",
+    "name": "Twilight Peach Aura",
+    "type": "animated-gradient",
+    "css_class": "twilight-peach-aura",
+    "gradient_preview": "linear-gradient(135deg, hsl(25, 100%, 70%) 0%, hsl(340, 80%, 65%) 50%, hsl(270, 70%, 60%) 100%)",
+    "notes": "Mystical glow effects in peach/orange tones"
+  },
+  {
+    "id": "flocus-violet",
+    "name": "Flocus Violet",
+    "type": "animated-gradient",
+    "css_class": "flocus-violet",
+    "gradient_preview": "linear-gradient(135deg, hsl(270, 80%, 30%) 0%, hsl(280, 70%, 50%) 50%, hsl(260, 60%, 40%) 100%)",
+    "notes": "Deep violet with flowing particle effects"
+  },
+  {
+    "id": "light-purple",
+    "name": "Light Purple",
+    "type": "gradient",
+    "css_class": "light-purple",
+    "gradient_preview": "linear-gradient(135deg, hsl(280, 70%, 80%) 0%, hsl(300, 60%, 85%) 100%)",
+    "notes": "Light purple gradient with heart mask overlay"
+  },
+  {
+    "id": "grainy-gradient",
+    "name": "Grainy Gradient",
+    "type": "gradient",
+    "css_class": "grainy-gradient",
+    "gradient_preview": "linear-gradient(135deg, hsl(220, 30%, 40%) 0%, hsl(280, 40%, 50%) 50%, hsl(200, 35%, 45%) 100%)",
+    "notes": "Film grain overlay on smooth gradient for vintage feel"
+  },
+  {
+    "id": "outer-space",
+    "name": "Outer Space",
+    "type": "animated-gradient",
+    "css_class": "outer-space",
+    "gradient_preview": "linear-gradient(135deg, hsl(240, 80%, 10%) 0%, hsl(280, 70%, 20%) 50%, hsl(200, 60%, 15%) 100%)",
+    "notes": "Deep space nebulae with slowly shifting cosmic colors"
+  },
+  {
+    "id": "arcade-neon",
+    "name": "Arcade",
+    "type": "animated-gradient",
+    "css_class": "arcade-neon",
+    "gradient_preview": "linear-gradient(45deg, hsl(300, 100%, 50%) 0%, hsl(200, 100%, 50%) 50%, hsl(60, 100%, 50%) 100%)",
+    "notes": "Retro 80s neon aesthetic with synthwave vibes"
+  },
+  {
+    "id": "cottagecore-dream",
+    "name": "Cottagecore Dream",
+    "type": "gradient",
+    "css_class": "cottagecore-dream",
+    "gradient_preview": "linear-gradient(135deg, hsl(30, 40%, 70%) 0%, hsl(50, 50%, 80%) 50%, hsl(20, 35%, 75%) 100%)",
+    "notes": "Warm earth tones with soft vintage feel"
+  },
+  {
+    "id": "matcha-aesthetic",
+    "name": "Matcha Aesthetic",
+    "type": "gradient",
+    "css_class": "matcha-aesthetic",
+    "gradient_preview": "linear-gradient(135deg, hsl(100, 40%, 75%) 0%, hsl(120, 35%, 80%) 50%, hsl(90, 45%, 78%) 100%)",
+    "notes": "Soft green gradient inspired by matcha tea"
+  },
+  {
+    "id": "fairy-lights-stars",
+    "name": "Fairy Lights & Stars",
+    "type": "animated-gradient",
+    "css_class": "fairy-lights-stars",
+    "gradient_preview": "linear-gradient(135deg, hsl(240, 40%, 20%) 0%, hsl(260, 50%, 30%) 50%, hsl(220, 45%, 25%) 100%)",
+    "notes": "Twinkling stars with warm fairy light effects"
+  },
+  {
+    "id": "dreamy-lavender-fields",
+    "name": "Dreamy Lavender Fields",
+    "type": "gradient",
+    "css_class": "dreamy-lavender-fields",
+    "gradient_preview": "linear-gradient(135deg, hsl(270, 50%, 80%) 0%, hsl(280, 45%, 85%) 50%, hsl(260, 55%, 78%) 100%)",
+    "notes": "Soft lavender gradients with floral essence"
+  },
+  {
+    "id": "butterfly-glow",
+    "name": "Butterfly Glow",
+    "type": "animated-gradient",
+    "css_class": "butterfly-glow",
+    "gradient_preview": "linear-gradient(135deg, hsl(200, 70%, 60%) 0%, hsl(280, 80%, 70%) 50%, hsl(340, 75%, 65%) 100%)",
+    "notes": "Iridescent colors with gentle butterfly-like movements"
+  },
+  {
+    "id": "y2k-sparkle",
+    "name": "Y2K Sparkle",
+    "type": "animated-gradient",
+    "css_class": "y2k-sparkle",
+    "gradient_preview": "linear-gradient(45deg, hsl(300, 100%, 60%) 0%, hsl(180, 100%, 60%) 50%, hsl(60, 100%, 60%) 100%)",
+    "notes": "Holographic effects with Y2K aesthetic sparkles"
+  },
+  {
+    "id": "rainbow-gradient-glow",
+    "name": "Rainbow Gradient Glow",
+    "type": "animated-gradient",
+    "css_class": "rainbow-gradient-glow",
+    "gradient_preview": "linear-gradient(90deg, hsl(0, 100%, 60%), hsl(60, 100%, 60%), hsl(120, 100%, 60%), hsl(180, 100%, 60%), hsl(240, 100%, 60%), hsl(300, 100%, 60%))",
+    "notes": "Vibrant rainbow gradients with glowing effects"
+  },
+  {
+    "id": "gothic-pastel",
+    "name": "Gothic Pastel",
+    "type": "gradient",
+    "css_class": "gothic-pastel",
+    "gradient_preview": "linear-gradient(135deg, hsl(280, 30%, 50%) 0%, hsl(300, 35%, 45%) 50%, hsl(260, 40%, 48%) 100%)",
+    "notes": "Dark pastels with gothic romance aesthetic"
+  },
+  {
+    "id": "grunge-collage",
+    "name": "Grunge Collage",
+    "type": "gradient",
+    "css_class": "grunge-collage",
+    "gradient_preview": "linear-gradient(135deg, hsl(30, 20%, 40%) 0%, hsl(0, 15%, 35%) 50%, hsl(20, 18%, 38%) 100%)",
+    "notes": "Distressed textures with grunge aesthetic"
+  }
+]

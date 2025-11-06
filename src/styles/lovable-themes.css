@@ -1,0 +1,704 @@
+/* Lovable Theme Styles */
+
+/* Heart & Love Themes */
+.plain-pink {
+  background: linear-gradient(45deg, hsl(330, 100%, 71%), hsl(350, 100%, 78%));
+  background-size: 400% 400%;
+  animation: flowingGradient 8s ease-in-out infinite;
+  position: relative;
+  overflow: hidden;
+}
+
+.plain-pink::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 60px;
+  height: 60px;
+  background: url('/public/assets/heart-mask.svg') no-repeat center;
+  background-size: contain;
+  transform: translate(-50%, -50%);
+  filter: drop-shadow(0 0 20px hsl(330, 100%, 71%));
+  animation: heartPulse 3s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.dark-purple-heart {
+  background: linear-gradient(135deg, hsl(270, 50%, 25%) 0%, hsl(300, 40%, 10%) 50%, hsl(270, 60%, 20%) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.dark-purple-heart::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 80px;
+  height: 80px;
+  background: url('/public/assets/heart-mask.svg') no-repeat center;
+  background-size: contain;
+  transform: translate(-50%, -50%);
+  filter: drop-shadow(0 0 30px hsl(300, 80%, 50%));
+  animation: heartGlow 4s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.light-pink {
+  background: linear-gradient(135deg, hsl(350, 100%, 85%) 0%, hsl(330, 100%, 90%) 50%, hsl(10, 100%, 80%) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.light-pink::before {
+  content: '';
+  position: absolute;
+  top: 30%;
+  left: 40%;
+  width: 50px;
+  height: 50px;
+  background: url('/public/assets/heart-mask.svg') no-repeat center;
+  background-size: contain;
+  filter: drop-shadow(0 0 15px hsl(350, 100%, 70%));
+  animation: flareMove 6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.light-pink::after {
+  content: '';
+  position: absolute;
+  top: 60%;
+  right: 30%;
+  width: 30px;
+  height: 30px;
+  background: radial-gradient(circle, hsl(350, 100%, 80%) 0%, transparent 70%);
+  border-radius: 50%;
+  animation: flareMove 8s ease-in-out infinite reverse;
+  pointer-events: none;
+}
+
+.light-purple {
+  background: linear-gradient(135deg, hsl(280, 70%, 80%) 0%, hsl(300, 60%, 85%) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.light-purple::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100px;
+  height: 100px;
+  background: url('/public/assets/heart-mask.svg') no-repeat center;
+  background-size: contain;
+  transform: translate(-50%, -50%);
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+/* Complex Gradient Themes */
+.twilight-peach-aura {
+  background: linear-gradient(135deg, hsl(20, 100%, 70%) 0%, hsl(30, 100%, 75%) 25%, hsl(40, 100%, 80%) 50%, hsl(350, 100%, 85%) 75%, hsl(280, 80%, 90%) 100%);
+  background-size: 400% 400%;
+  animation: flowingGradient 12s ease-in-out infinite;
+  position: relative;
+}
+
+.twilight-peach-aura::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(ellipse at 30% 20%, hsl(30, 100%, 80%) 0%, transparent 50%),
+              radial-gradient(ellipse at 70% 80%, hsl(350, 100%, 80%) 0%, transparent 50%);
+  opacity: 0.6;
+  animation: flowingGradient 15s ease-in-out infinite reverse;
+  pointer-events: none;
+}
+
+.flocus-violet {
+  background: linear-gradient(135deg, hsl(260, 60%, 30%) 0%, hsl(280, 70%, 40%) 50%, hsl(300, 60%, 25%) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.flocus-violet::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, hsl(280, 100%, 70%) 0%, transparent 40%);
+  animation: blobMove1 20s linear infinite;
+  pointer-events: none;
+}
+
+.grainy-gradient {
+  background: linear-gradient(135deg, hsl(220, 30%, 20%) 0%, hsl(240, 40%, 30%) 50%, hsl(260, 50%, 25%) 100%);
+  position: relative;
+}
+
+.grainy-gradient::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('/public/assets/noise.png');
+  background-repeat: repeat;
+  opacity: 0.1;
+  pointer-events: none;
+}
+
+.outer-space {
+  background: linear-gradient(135deg, hsl(240, 100%, 5%) 0%, hsl(260, 80%, 10%) 25%, hsl(280, 90%, 15%) 50%, hsl(300, 70%, 8%) 75%, hsl(220, 100%, 3%) 100%);
+  background-size: 600% 600%;
+  animation: flowingGradient 25s ease-in-out infinite;
+  position: relative;
+}
+
+.outer-space::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(2px 2px at 20px 30px, #eee, transparent),
+              radial-gradient(2px 2px at 40px 70px, rgba(255,255,255,0.8), transparent),
+              radial-gradient(1px 1px at 90px 40px, #fff, transparent),
+              radial-gradient(1px 1px at 130px 80px, rgba(255,255,255,0.6), transparent),
+              radial-gradient(2px 2px at 160px 30px, #ddd, transparent);
+  background-repeat: repeat;
+  background-size: 200px 100px;
+  animation: sparkle 3s linear infinite;
+  pointer-events: none;
+}
+
+.arcade-neon {
+  background: linear-gradient(45deg, hsl(300, 100%, 25%) 0%, hsl(200, 100%, 30%) 25%, hsl(300, 100%, 25%) 50%, hsl(200, 100%, 30%) 75%, hsl(300, 100%, 25%) 100%);
+  background-size: 400% 400%;
+  animation: flowingGradient 6s ease-in-out infinite;
+}
+
+/* Animated Movement Backgrounds */
+.lava-lamp {
+  background: #1a0033;
+  position: relative;
+  overflow: hidden;
+}
+
+.lava-lamp::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(ellipse, #ff6b6b 0%, #ee5a24 30%, transparent 70%);
+  animation: blobMove1 15s ease-in-out infinite;
+}
+
+.lava-lamp::after {
+  content: '';
+  position: absolute;
+  bottom: -50%;
+  right: -50%;
+  width: 150%;
+  height: 150%;
+  background: radial-gradient(ellipse, #ffa726 0%, #ff7043 40%, transparent 70%);
+  animation: blobMove2 18s ease-in-out infinite;
+}
+
+/* Lofi & Study Themes */
+.lofi-cafe {
+  background-image: url('/images/lofi-cafe-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Removed lofi-bedroom theme */
+
+/* Nature & Seasonal */
+.morning-sakura {
+  background-image: url('/images/morning-sakura.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.forest-retreat {
+  background-image: url('/images/forest-retreat.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.butterfly-conservatory {
+  background-image: url('/images/butterfly-conservatory.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Urban & City */
+.seoul-night-cafe {
+  background-image: url('/images/seoul-night-cafe.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.rainy-nyc-evening {
+  background-image: url('/images/rainy-nyc-evening.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Minimalist */
+.minimalist-desert {
+  background: linear-gradient(135deg, #f7f1e3 0%, #d4a574 100%);
+}
+
+/* Water & Ocean */
+.underwater-reef {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.tropical-river {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+}
+
+.coastal-breeze {
+  background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
+}
+
+/* Pinterest Aesthetic Themes */
+.pastel-cloudcore {
+  background: linear-gradient(135deg, #ffeadd 0%, #e3f2fd 25%, #f3e5f5 50%, #fff3e0 75%, #e8f5e8 100%);
+}
+
+.cottagecore-dream {
+  background: linear-gradient(135deg, #f4e4bc 0%, #d4a574 25%, #8fbc8f 50%, #ddb892 75%, #e6d7b7 100%);
+}
+
+.matcha-aesthetic {
+  background: linear-gradient(135deg, #c8e6c9 0%, #a5d6a7 25%, #81c784 50%, #66bb6a 75%, #4caf50 100%);
+}
+
+.vanilla-girl {
+  background: linear-gradient(135deg, #faf0e6 0%, #f5f5dc 25%, #fffacd 50%, #faebd7 75%, #f8f8ff 100%);
+}
+
+.fairy-lights-stars {
+  background: linear-gradient(135deg, #1e1e2e 0%, #2d2d44 50%, #3e3e5e 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.fairy-lights-stars::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(2px 2px at 30px 50px, #ffd700, transparent),
+              radial-gradient(1px 1px at 80px 30px, #fff, transparent),
+              radial-gradient(2px 2px at 120px 80px, #ffd700, transparent),
+              radial-gradient(1px 1px at 160px 40px, #fff, transparent);
+  background-size: 200px 150px;
+  animation: sparkle 4s linear infinite;
+}
+
+.angelcore {
+  background: linear-gradient(135deg, #ffffff 0%, #fffacd 25%, #f0f8ff 50%, #fff8dc 75%, #ffffff 100%);
+}
+
+.dreamy-lavender-fields {
+  background: linear-gradient(135deg, #e1bee7 0%, #ba68c8 25%, #ab47bc 50%, #9c27b0 75%, #8e24aa 100%);
+}
+
+.butterfly-glow {
+  background: linear-gradient(45deg, #ff9a9e 0%, #fad0c4 25%, #a8edea 50%, #fed6e3 75%, #d299c2 100%);
+  background-size: 400% 400%;
+  animation: flowingGradient 10s ease-in-out infinite;
+}
+
+.y2k-sparkle {
+  background: linear-gradient(45deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #f5576c 75%, #4facfe 100%);
+  background-size: 400% 400%;
+  animation: flowingGradient 8s ease-in-out infinite;
+  position: relative;
+}
+
+.y2k-sparkle::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 20% 30%, rgba(255,255,255,0.3) 2px, transparent 2px),
+              radial-gradient(circle at 80% 70%, rgba(255,255,255,0.4) 1px, transparent 1px),
+              radial-gradient(circle at 60% 20%, rgba(255,255,255,0.2) 3px, transparent 3px);
+  background-size: 100px 100px;
+  animation: sparkle 2s linear infinite;
+}
+
+.rainbow-gradient-glow {
+  background: linear-gradient(45deg, #ff0000 0%, #ff8000 14%, #ffff00 28%, #80ff00 42%, #00ff00 57%, #00ff80 71%, #00ffff 85%, #8000ff 100%);
+  background-size: 400% 400%;
+  animation: flowingGradient 6s ease-in-out infinite;
+}
+
+.moody-forestcore {
+  background-image: url('/images/mystic-forest.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.cyberpunk-neon-glow {
+  background-image: url('/images/cyberpunk-neon.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.gothic-pastel {
+  background: linear-gradient(135deg, #2d1b2e 0%, #5d4e75 25%, #8e7cc3 50%, #c8b2db 75%, #f0eef6 100%);
+}
+
+.grunge-collage {
+  background: linear-gradient(135deg, #2c2c2c 0%, #4a4a4a 25%, #6b6b6b 50%, #3d3d3d 75%, #1f1f1f 100%);
+  position: relative;
+}
+
+.grunge-collage::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('/public/assets/noise.png');
+  opacity: 0.3;
+  mix-blend-mode: overlay;
+}
+
+/* Image-based themes */
+.tangled {
+  background-image: url('/images/tangled.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.frog-village {
+  background-image: url('/images/frog-village.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.jellyfish {
+  background-image: url('/images/jellyfish.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.starry-night-tree {
+  background-image: url('/images/starry-night-tree.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.purple-flowers {
+  background-image: url('/images/purple-flowers.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.full-moon {
+  background-image: url('/images/full-moon.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.lightning-storm {
+  background-image: url('/images/lightning-storm.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.cute-dolls {
+  background-image: url('/images/cute-dolls.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.toothless {
+  background-image: url('/images/toothless.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.spider-man {
+  background-image: url('/images/spider-man.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.spiderman-city {
+  background-image: url('/images/spiderman-city.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.zootopia {
+  background-image: url('/images/zootopia.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hello-kitty {
+  background-image: url('/images/hello-kitty.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.koi-garden {
+  background-image: url('/images/koi-garden.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.white-lilies {
+  background-image: url('/images/white-lilies.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.cat-in-leaves {
+  background-image: url('/images/cat-in-leaves.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.starry-night-city {
+  background-image: url('/images/starry-night-city.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.powerpuff-girls {
+  background-image: url('/images/powerpuff-girls.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.gumball-darwin {
+  background-image: url('/images/gumball-darwin.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.peaceful-pond {
+  background-image: url('/images/peaceful-pond.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.purple-beach {
+  background-image: url('/images/purple-beach.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.star-wars {
+  background-image: url('/images/star-wars.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.pixar-car {
+  background-image: url('/images/pixar-car.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.pink-flowers {
+  background-image: url('/images/pink-flowers.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.blue-aura {
+  background-image: url('/images/blue-aura.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.pink-aura {
+  background-image: url('/images/pink-aura.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.purple-aura {
+  background-image: url('/images/purple-aura.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.brooklyn-bridge {
+  background-image: url('/images/brooklyn-bridge.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.mountain-lake {
+  background-image: url('/images/mountain-lake.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.sunset-mountains {
+  background-image: url('/images/sunset-mountains.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.blue-flower {
+  background-image: url('/images/blue-flower.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.aurora-borealis {
+  background-image: url('/images/aurora-borealis.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Animations */
+@keyframes heartPulse {
+  0%, 100% { transform: translate(-50%, -50%) scale(1); }
+  50% { transform: translate(-50%, -50%) scale(1.05); }
+}
+
+@keyframes heartGlow {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 0.9; }
+}
+
+@keyframes flareMove {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(-20px, -10px) scale(1.2); }
+}
+
+@keyframes flowingGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes blobMove1 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(30px, -50px) scale(1.1); }
+  66% { transform: translate(-20px, -30px) scale(0.9); }
+}
+
+@keyframes blobMove2 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  25% { transform: translate(-40px, 20px) scale(1.2); }
+  75% { transform: translate(20px, -40px) scale(0.8); }
+}
+
+@keyframes sparkle {
+  0%, 100% { opacity: 0.8; }
+  50% { opacity: 1; }
+}
+
+/* New Background Image Themes */
+.minions {
+  background-image: url('/images/minions.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.zootopia-orange {
+  background-image: url('/images/zootopia-2.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.southwest-landscape {
+  background-image: url('/images/southwest-landscape.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.pink-flowers-garden {
+  background-image: url('/images/pink-flowers-2.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.butterflies-magic {
+  background-image: url('/images/butterflies.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.dark-forest-lantern {
+  background-image: url('/images/dark-forest.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+/* Dark mode adjustments */
+@media (prefers-color-scheme: dark) {
+  .minimalist-black-white {
+    background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 50%, #2d2d2d 100%);
+  }
+}
